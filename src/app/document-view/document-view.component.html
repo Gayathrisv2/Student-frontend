@@ -1,0 +1,33 @@
+<div class="container mt-4">
+  <h3>Student Documents</h3>
+
+  <div *ngIf="documents.length === 0">
+    No documents found.
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let doc of documents">
+      <div class="card p-2 shadow">
+
+        <h5>{{ doc.documentName }}</h5>
+
+        <!-- If image -->
+        <img *ngIf="doc.documentData"
+             [src]="getImage(doc.documentData)"
+             class="img-fluid"
+             alt="Document Image">
+
+        <p><strong>Uploaded:</strong> {{ doc.uploadTime }}</p>
+
+        <div *ngIf="documents.length === 0">
+  No documents found.
+</div>
+
+<div *ngFor="let doc of documents">
+  <h4>{{ doc.documentName }}</h4>
+  <img [src]="getImage(doc.documentData)" width="200" />
+</div>
+      </div>
+    </div>
+  </div>
+</div>

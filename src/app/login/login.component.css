@@ -1,0 +1,143 @@
+/* Background */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #8c90bd, #bba3aa);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Glass card */
+form {
+  width: 380px;
+  padding: 40px 35px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+/* Form group */
+.form-group {
+  margin-bottom: 22px;
+}
+
+/* Label */
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #f1f1f1;
+  font-size: 14px;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #333;
+  background: rgba(255, 255, 255, 0.9);
+  transition: 0.3s ease;
+}
+
+/* Input focus */
+input:focus {
+  transform: scale(1.02);
+  box-shadow: 0 0 0 3px rgba(195, 55, 100, 0.35);
+}
+
+/* Error message */
+.error {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #ffb3b3;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+/* Button hover */
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(221, 36, 118, 0.6);
+}
+
+/* Disabled button */
+button:disabled {
+  background: rgba(255, 255, 255, 0.4);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.login-success {
+  margin-top: 20px;
+  padding: 20px;
+  background: linear-gradient(135deg, #e7ecec, #e1e9e4);
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.login-success h3 {
+  color: #070707;
+  margin-bottom: 8px;
+}
+
+.login-success p {
+  color: #1b1d1d;
+  margin-bottom: 15px;
+}
+
+.register-btn {
+  background: linear-gradient(135deg, #011118, #13dd89);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.register-btn:hover {
+  transform: translateY(-2px);
+}

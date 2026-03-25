@@ -1,0 +1,56 @@
+<div class="students-wrapper">
+
+  <div class="table-header">
+    <h2>Student List</h2>
+
+    <div class="download-wrapper">
+      <button class="download-btn" (click)="toggleDropdown()">
+        ⬇ Download
+      </button>
+
+      <div class="dropdown" *ngIf="showDropdown">
+        <button (click)="downloadPdf()"> Download as PDF</button>
+        <button (click)="downloadExcel()"> Download as Excel</button>
+      </div>
+    </div>
+  </div>
+
+  <table class="rainbow-table" cellpadding="10">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Email</th>
+        <th>Mobile</th>
+        <th>Address 1</th>
+        <th>Address 2</th>
+        <th>Pincode</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let s of students">
+        <td>{{ s.id }}</td>
+        <td>{{ s.first_Name }}</td>
+        <td>{{ s.last_Name }}</td>
+        <td>{{ s.email }}</td>
+        <td>{{ s.mobile_Number }}</td>
+        <td>{{ s.address_Line1 }}</td>
+        <td>{{ s.address_Line2 }}</td>
+        <td>{{ s.pincode }}</td>
+
+        <td>
+      <button (click)="viewDocuments(s.id)">
+        📄 View Documents
+      </button>
+      <div *ngIf="!s.documentUploaded">
+    <input type="file" (change)="onFileSelected($event, s)" />
+  </div>
+    </td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>

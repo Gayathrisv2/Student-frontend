@@ -1,0 +1,19 @@
+<div class="upload-page">
+  <div class="upload-card">
+    <h2>Upload Document</h2>
+
+    <input
+      type="file"
+      class="file-input"
+      (change)="onFileSelected($event)"
+    />
+
+    <button class="upload-btn" (click)="uploadDocument()">
+      Upload
+    </button>
+
+    <div class="success-message" *ngIf="uploadSuccess">
+       File uploaded successfully!
+    </div>
+  </div>
+</div>

@@ -1,0 +1,137 @@
+<div class="register-page">
+  <div class="register-card">
+
+    <!-- ✅ SUCCESS SECTION -->
+    <div *ngIf="registrationSuccess" class="success-box">
+      <h2>🎉 Registration Successful</h2>
+      <p>Your details have been registered successfully.</p>
+
+      <div class="success-actions">
+
+        <!-- ✅ NEW Upload Button -->
+        <button class="upload-btn" (click)="goToUpload()">
+          Upload Documents
+        </button>
+
+        <button class="login-btn" (click)="goToLogin()">
+          Go to Login
+        </button>
+
+        <button class="view-btn" (click)="goToViewStudents()">
+          View All Students
+        </button>
+
+      </div>
+    </div>
+
+    <!-- ✅ REGISTER FORM (HIDDEN AFTER SUCCESS) -->
+    <form
+      *ngIf="!registrationSuccess"
+      #regForm="ngForm"
+      (ngSubmit)="onRegister()"
+      novalidate
+    >
+
+      <h2>Student Registration</h2>
+
+      <div class="form-grid">
+
+        <input
+          type="text"
+          placeholder="First Name"
+          name="firstName"
+          [(ngModel)]="student.first_Name"
+          #firstName="ngModel"
+          required
+          pattern="^[A-Za-z ]+$"
+        />
+        <div class="error" *ngIf="firstName.invalid && (firstName.dirty || firstName.touched)">
+          Enter valid first name
+        </div>
+
+        <input
+          type="text"
+          placeholder="Last Name"
+          name="lastName"
+          [(ngModel)]="student.last_Name"
+          #lastName="ngModel"
+          required
+          pattern="^[A-Za-z ]+$"
+        />
+        <div class="error" *ngIf="lastName.invalid && (lastName.dirty || lastName.touched)">
+          Enter valid last name
+        </div>
+
+        <input
+          type="email"
+          placeholder="Email"
+          name="email"
+          [(ngModel)]="student.email"
+          #email="ngModel"
+          required
+        />
+        <div class="error" *ngIf="email.invalid && (email.dirty || email.touched)">
+          Enter valid email address
+        </div>
+
+        <input
+          type="text"
+          placeholder="Mobile Number"
+          name="mobile"
+          [(ngModel)]="student.mobile_Number"
+          #mobile="ngModel"
+          required
+          pattern="^[0-9]{10}$"
+        />
+        <div class="error" *ngIf="mobile.invalid && (mobile.dirty || mobile.touched)">
+          Enter 10 digit mobile number
+        </div>
+
+        <input
+          type="text"
+          placeholder="Address Line 1"
+          name="addr1"
+          [(ngModel)]="student.address_Line1"
+          #addr1="ngModel"
+          required
+        />
+        <div class="error" *ngIf="addr1.invalid && (addr1.dirty || addr1.touched)">
+          Address is required
+        </div>
+
+        <input
+          type="text"
+          placeholder="Address Line 2"
+          name="addr2"
+          [(ngModel)]="student.address_Line2"
+        />
+
+        <input
+          type="text"
+          placeholder="Pincode"
+          name="pincode"
+          [(ngModel)]="student.pincode"
+          #pincode="ngModel"
+          required
+          pattern="^[0-9]{6}$"
+        />
+        <div class="error" *ngIf="pincode.invalid && (pincode.dirty || pincode.touched)">
+          Enter 6 digit pincode
+        </div>
+
+      </div>
+
+      <button class="register-btn" type="submit" [disabled]="regForm.invalid">
+        Register
+      </button>
+
+      <button
+        type="button"
+        class="view-btn"
+        (click)="goToViewStudents()">
+        View All Students
+      </button>
+
+    </form>
+  </div>
+</div>

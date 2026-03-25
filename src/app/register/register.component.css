@@ -1,0 +1,152 @@
+/* Full page background */
+.register-page {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+.register-card {
+  width: 500px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+
+/* Heading */
+.register-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Grid layout */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* Inputs */
+.form-grid input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: rgb(255, 255, 255);
+}
+
+/* Full width fields */
+.form-grid input:nth-child(3),
+.form-grid input:nth-child(4),
+.form-grid input:nth-child(5),
+.form-grid input:nth-child(6),
+.form-grid input:nth-child(7) {
+  grid-column: span 2;
+}
+
+/* Focus effect */
+.form-grid input:focus {
+  box-shadow: 0 0 0 2px #ff4b2b;
+}
+
+/* Button */
+.register-btn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Button hover */
+.register-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(255, 75, 43, 0.6);
+}
+
+.error {
+  color: #ffdddd;
+  font-size: 13px;
+  margin-top: -10px;
+  margin-bottom: 5px;
+}
+.view-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #106ee9;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background: #1a68d1;
+}
+.success-box {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.4s ease;
+}
+
+.success-box h3 {
+  color: #166534;
+  margin-bottom: 8px;
+}
+
+.success-box p {
+  color: #5cb6b9;
+  margin-bottom: 20px;
+}
+
+.success-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.login-btn {
+  background: linear-gradient(135deg, #a6a7d8, #5f2bd8);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.view-btn {
+  background: linear-gradient(135deg, #c5e0e0, #494d4a);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-btn:hover,
+.view-btn:hover {
+  transform: translateY(-2px);
+}
